@@ -117,7 +117,7 @@ Gallery Perusahaan
     })
   </script>
 
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@8"></script>
+<script src="{{ asset('vendor/sweetalert/sweetalert.all.js') }}"></script>
 <script>
     $('button#delete').on('click', function(e){
         e.preventDefault();
@@ -126,7 +126,7 @@ Gallery Perusahaan
         Swal.fire({
             title: 'Apakah kamu yakin hapus data ini?',
             text: "Data yang sudah dihapus tidak bisa dikembalikan!",
-            type: 'warning',
+            icon: 'warning',
             showCancelButton: true,
             confirmButtonColor: '#3085d6',
             cancelButtonColor: '#d33',
